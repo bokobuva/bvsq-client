@@ -20,6 +20,7 @@ import {
   YouTubeIcon,
   InstagramIcon,
   ShoppingCartWhiteIcon,
+  ProfileIcon,
 } from "../../../utils/icons";
 import Logo from "./Logo";
 import PropTypes from "prop-types";
@@ -259,7 +260,13 @@ const Header = ({ className }) => {
               <OutterLink
                 name="instagram"
                 link="https://www.instagram.com/blackviperssquad/"
+                style={{
+                  marginRight: "1em",
+                }}
               />
+              <Link to="https://members.bvsq.com" className={styles.customLink}>
+                <ProfileIcon />
+              </Link>
             </HStack>
           </Flex>
         </Flex>
