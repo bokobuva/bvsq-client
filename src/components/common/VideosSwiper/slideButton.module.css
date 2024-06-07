@@ -1,0 +1,39 @@
+.icon {
+    position: absolute;
+    top: 45%;
+    translate: 0 -50%;
+    z-index: 9999;
+    transition: scale 0.1s linear;
+}
+
+.icon:hover {
+    scale: 1.3;
+}
+
+.icon path {
+    fill: #8fb66c;
+}
+
+.icon:focus-visible {
+    outline: none !important;
+}
+
+@media (max-width: 768px) {
+    .icon svg {
+        height: 45px;
+    }
+
+    .icon:hover {
+        scale: unset;
+    }
+}
+
+@media (max-width: 425px) {
+    .icon {
+        top: 47%;
+    }
+
+    .icon svg {
+        height: 35px;
+    }
+}

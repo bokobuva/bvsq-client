@@ -1,0 +1,91 @@
+.swiper {
+    height: 430px;
+}
+
+.swiper>div:first-child {
+    height: 90% !important;
+}
+
+.swiper>div:last-of-type {
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+    height: 20px;
+    z-index: 9999;
+}
+
+.swiper>div:last-of-type>span {
+    width: 10px;
+    height: 10px;
+    margin: 0 6px !important;
+    background-color: #8fb66c;
+    transition: scale 0.1s linear;
+}
+
+.swiper>div:last-of-type>span:hover {
+    scale: 1.3;
+}
+
+.slide {
+    text-align: center;
+    font-size: 18px;
+    /* background: #fff; */
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.slide iframe {
+    display: block;
+    height: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .swiper {
+        width: 100%;
+        height: 300px;
+    }
+
+    .swiper>div:first-child {
+        height: 85%;
+    }
+
+    .swiper>div:last-of-type>span:hover {
+        scale: unset;
+    }
+}
+
+@media (max-width: 580px) {
+    .swiper {
+        height: 240px;
+    }
+
+    .swiper>div:first-child {
+        height: 80% !important;
+    }
+}
+
+@media (max-width: 426px) {
+    .swiper {
+        height: 210px;
+    }
+
+    .swiper>div:first-child {
+        height: 85% !important;
+    }
+}
+
+@media (max-width: 376px) {
+    .swiper {
+        height: 170px;
+    }
+
+    .swiper>div:first-child {
+        height: 80% !important;
+    }
+}

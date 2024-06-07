@@ -1,0 +1,35 @@
+.header {
+  background-color: var(--logo-grey);
+}
+
+.logoWrapper {
+  top: 1rem;
+  left: -1rem;
+}
+
+.active_link {
+  background-color: var(--basic-yellow);
+}
+
+.logoStyles {
+  width: 30px;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.customLink svg {
+
+  display: inline;
+}
+
+@media (min-with: 769px) {
+  .logoWrapper {
+    top: auto;
+    left: auto;
+  }
+
+  .customLink:not(:last-child) {
+    margin-left: 2.5rem;
+    margin-right: 0.75rem;
+  }
+}

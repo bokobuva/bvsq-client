@@ -1,0 +1,78 @@
+.imageWrapper {
+  width: 100%;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  height: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.imageWrapper img {
+  height: 100%;
+  position: absolute;
+  object-fit: cover;
+  vertical-align: middle;
+}
+
+.stockInfo {
+  position: absolute;
+  bottom: -0.75rem;
+  left: -1.6rem;
+  width: fit-content;
+  color: white;
+  background-color: #1F1F1F;
+  padding: 0.25rem;
+}
+
+.stockInfoSoldout {
+  background-color: lightgray;
+  color: rgb(80, 80, 80)
+}
+
+@media (min-width: 370px) {
+  /* .imageWrapper {
+    width: 180px;
+	  height: 180px;
+  } */
+
+  .stockInfo {
+    left: -1.75rem;
+  }
+}
+/*
+@media (min-width: 390px) {
+  .imageWrapper {
+    width: 200px;
+	  height: 200px;
+  }
+  
+}
+@media (min-width: 400px) {
+  .imageWrapper {
+    width: 160px;
+	  height: 160px;
+  }
+
+}
+@media (min-width: 500px) {
+  .imageWrapper {
+    width: 180px;
+	  height: 180px;
+  }
+}
+@media (min-width: 550px) {
+  .imageWrapper {
+    inset: 0;
+    width: 120px;
+	  height: 120px;
+  }
+}
+
+@media (min-width: 1080px) {
+  .imageWrapper {
+    inset: 0;
+    width: 120px;
+    height: 120px;
+  }
+  
+} */

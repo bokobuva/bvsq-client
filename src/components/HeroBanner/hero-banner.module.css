@@ -1,0 +1,797 @@
+.herroBannerSection {
+  overflow: hidden;
+  position: relative;
+  height: 35vh;
+}
+.imageWrapper {
+  position: absolute; 
+	width: 100%;
+	height: 100%; 
+  inset: 0;
+	opacity: 0;
+	animation-name: fade-zoom;
+	animation-duration: 24s;
+	animation-iteration-count: infinite;
+}
+.imageWrapper::after {
+  position: absolute; 
+  content: "";
+	width: 100%;
+	height: 100%; 
+  background: rgb(0, 0, 0);
+  background: linear-gradient(90deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4));
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.markup {
+  width: 75%;
+  top: 70%;
+  left: 49%;
+  transform: translate(-51%, -30%);
+  position: absolute;
+}
+.title {
+  font-size: 2rem;
+  color: lightgray;
+  font-weight: 650;
+  text-shadow: 4px 4px 8px #6d8a50;
+  text-transform: uppercase;
+  line-height: 1.15;
+  animation-name: title-animate;
+	animation-duration: 24s;
+	animation-iteration-count: infinite;
+}
+
+.herroBannerSection p {
+  display: none;
+}
+
+.linkWrapper{
+  color: #8fb66c;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  margin-top: 1rem;
+  text-transform: uppercase;
+}
+
+.linkWrapper {
+  inset: 0;
+  opacity: 0;
+  animation: animate-link 24s infinite;
+} 
+.linkWrapper a{
+  margin-right: 5rem;
+} 
+
+.herroBannerSection a:hover{
+  cursor: pointer;
+  color:#6d8a50;
+  text-decoration: none;
+}
+
+.titleWrapper {
+  overflow: hidden;
+}
+
+.paragraphWrapper {
+  display: none;
+}
+
+
+/* animations */
+
+.delay3 {
+  animation-delay: 0s;
+}
+.delay2 {
+  animation-delay: 8s;
+}
+.delay1 {
+  animation-delay: 16s;
+}
+
+@keyframes fade-zoom {
+	0% {
+        opacity:0;
+	transform: scale(100%);
+    }
+	4% {
+        opacity:1
+    }
+	33.33% {
+        opacity:1
+    }
+	48.66% {
+        opacity:0
+    }
+	100% {
+        opacity:0; 
+	transform: scale(110%);
+    }
+}
+
+
+@keyframes title-animate {
+  0% {
+    transform: translateX(250%);
+    opacity: 1;
+  }
+  3% {
+    transform: translateX(200%);
+    opacity: 1;
+  }
+  15% {
+    transform: translateX(0)
+  }
+  25% {
+    transform: translateX(0)
+  }
+  32% {
+    opacity: 1;
+    transform: translateY(0)
+  }
+  35% {
+    opacity: 0;
+    transform: translateY(101%)
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes animate-link {
+  0% {
+    opacity: 0;
+    transform: translateY(250%);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(250%)
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(0)
+  }
+  26% {
+    opacity: 1;
+    transform: translateY(0)
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(0)
+  }
+  32% {
+    opacity: 1;
+    transform: translateY(0)
+  }
+  35% {
+    opacity: 0;
+    transform: translateY(101%)
+  }
+  40%{
+    transform: translateY(0)
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+
+@media (min-width: 425px){
+  .herroBannerSection {
+    height: calc(40vh);
+  }
+}
+
+@media (min-width: 475px){
+  .title {
+    width: 75%
+  }
+
+  @keyframes title-animate {
+    0% {
+      transform: translateX(250%);
+      opacity: 1;
+    }
+    3% {
+      transform: translateX(200%);
+      opacity: 1;
+    }
+    15% {
+      transform: translateX(0)
+    }
+    25% {
+      transform: translateX(0)
+    }
+    32% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    35% {
+      opacity: 0;
+      transform: translateY(101%)
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes animate-link {
+    0% {
+      opacity: 0;
+      transform: translateY(250%);
+    }
+    12% {
+      opacity: 1;
+      transform: translateY(250%)
+    }
+    18% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    26% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    32% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    35% {
+      opacity: 0;
+      transform: translateY(101%)
+    }
+    40%{
+      transform: translateY(0)
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+  
+}
+
+@media (min-width: 550px){
+  .title {
+    width: 100%;
+    transform: translateX(250%);
+  }
+
+  .titleWrapper {
+    overflow: hidden;
+    width: 70%;
+  }
+
+  @keyframes fade-zoom {
+    0% {
+          opacity:0;
+    transform: scale(100%);
+      }
+    4% {
+          opacity:1
+      }
+    33.33% {
+          opacity:1
+      }
+    48.66% {
+          opacity:0
+      }
+    100% {
+          opacity:0; 
+    transform: scale(110%);
+      }
+  }
+
+  @keyframes title-animate {
+    0% {
+      transform: translateX(101%);
+      opacity: 1;
+    }
+    10% {
+      transform: translateX(101%);
+      opacity: 1;
+    }
+    16% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    30% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    35% {
+      transform: translateY(101%);
+      opacity: 1;
+    }
+    35% {
+      opacity: 0;
+    }
+    
+    100% {
+      transform: translateX(250%);
+      opacity: 0;
+    }
+  }
+
+  @keyframes animate-link {
+    0% {
+      opacity: 0;
+      transform: translateY(200%);
+    }
+    15% {
+      opacity: 1;
+      transform: translateY(200%)
+    }
+    20% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    31% {
+      opacity: 0;
+      transform: translateY(101%)
+    }
+    35% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+  
+  
+}
+
+@media (min-width: 650px){
+
+  @keyframes animate-link {
+    0% {
+      opacity: 0;
+      transform: translateY(300%);
+    }
+    15% {
+      opacity: 1;
+      transform: translateY(300%)
+    }
+    20% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    31% {
+      opacity: 0;
+      transform: translateY(101%)
+    }
+    35% {
+      opacity: 0;
+      transform: translateY(300%)
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+@media (min-width: 700px){
+  .herroBannerSection {
+    height: 50vh;
+  }
+  .markup {
+    width: 70%;
+    top: 70%;
+    left: 45%;
+    transform: translate(-55%, -30%);
+    position: absolute;
+  }
+
+  @keyframes title-animate {
+    0% {
+      transform: translateX(101%);
+      opacity: 1;
+    }
+    10% {
+      transform: translateX(101%);
+      opacity: 1;
+    }
+    20% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    30% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    35% {
+      transform: translateY(101%);
+      opacity: 1;
+    }
+    35% {
+      opacity: 0;
+    }
+    
+    100% {
+      transform: translateX(250%);
+      opacity: 0;
+    }
+  }
+
+  @keyframes animate-link {
+    0% {
+      opacity: 0;
+      transform: translateY(500%);
+    }
+    15% {
+      opacity: 1;
+      transform: translateY(500%)
+    }
+    20% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    31% {
+      opacity: 0;
+      transform: translateY(101%)
+    }
+    35% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+@media (min-width: 769px) {
+  .herroBannerSection {
+    height: calc(65vh - 55.14px);
+  }
+  .herroBannerSection p {
+    display: block;
+    color: lightgray;
+    width: 75%;
+    text-shadow: 4px 4px 8px #6d8a50;
+    text-transform: uppercase;
+    animation: animate-link 10s ease-in-out forwards infinite;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+  .markup {
+    width: 50%;
+    overflow: hidden;
+    top: 60%;
+    left: 60%;
+    transform: translate(-40%, -40%);
+    position: absolute;
+  }
+  .herroBannerSection h1 {
+    font-size: 2rem;
+    width: 75%;
+  }
+  .markup {
+    width: 70%;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    position: absolute;
+  }
+
+  @keyframes title-animate {
+    0% {
+      transform: translateX(150%);
+      opacity: 1;
+    }
+    10% {
+      transform: translateX(150%);
+      opacity: 1;
+    }
+    22% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    30% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    35% {
+      transform: translateY(101%);
+      opacity: 1;
+    }
+    35% {
+      opacity: 0;
+    }
+    
+    100% {
+      transform: translateX(250%);
+      opacity: 0;
+    }
+  }
+  @keyframes animate-link {
+    0% {
+      opacity: 0;
+      transform: translateY(500%);
+    }
+    15% {
+      opacity: 1;
+      transform: translateY(500%)
+    }
+    20% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    31% {
+      opacity: 0;
+      transform: translateY(101%)
+    }
+    35% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+@media (min-width: 1024px) {
+
+  .herroBannerSection {
+    height: calc(90vh - 55.14px);
+  }
+  .markup {
+    width: 50%;
+    overflow: hidden;
+    top: 65%;
+    left: 42%;
+    transform: translate(-57%, -35%);
+  }
+
+  .herroBannerSection img {
+    margin: 0
+  }
+
+  @keyframes title-animate {
+    0% {
+      transform: translateX(150%);
+      opacity: 1;
+    }
+    10% {
+      transform: translateX(150%);
+      opacity: 1;
+    }
+    22% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    30% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    35% {
+      transform: translateY(101%);
+      opacity: 1;
+    }
+    35% {
+      opacity: 0;
+    }
+    
+    100% {
+      transform: translateX(250%);
+      opacity: 0;
+    }
+  }
+  @keyframes animate-link {
+    0% {
+      opacity: 0;
+      transform: translateY(500%);
+    }
+    15% {
+      opacity: 1;
+      transform: translateY(500%)
+    }
+    20% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    31% {
+      opacity: 0;
+      transform: translateY(101%)
+    }
+    35% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+  
+}
+
+@media (min-width: 1200px) {
+  .herroBannerSection {
+    height: calc(100vh - 55.14px);
+  }
+  .markup {
+    width: 75%;
+    top: 60%;
+    left: 55%;
+    transform: translate(-54%, -40%);
+  }
+
+  .herroBannerSection h1 {
+    font-size: 3.5rem;
+  }
+
+  .paragraphWrapper {
+    inset: 0;
+    opacity: 0;
+    display: block;
+    animation: paragraph-animate 24s infinite;
+    overflow: hidden;
+  }
+
+  .delay3 {
+    animation-delay: 0s;
+  }
+  .delay2 {
+    animation-delay: 8s;
+  }
+  .delay1 {
+    animation-delay: 16s;
+  }
+  
+
+  @keyframes title-animate {
+    0% {
+      transform: translateX(150%);
+      opacity: 1;
+    }
+    10% {
+      transform: translateX(150%);
+      opacity: 1;
+    }
+    22% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    30% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    35% {
+      transform: translateY(101%);
+      opacity: 1;
+    }
+    35% {
+      opacity: 0;
+    }
+    
+    100% {
+      transform: translateX(250%);
+      opacity: 0;
+    }
+  }
+  @keyframes animate-link {
+    0% {
+      opacity: 0;
+      transform: translateY(101%);
+    }
+    19% {
+      opacity: 1;
+      transform: translateY(101%)
+    }
+    24% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    31% {
+      opacity: 0;
+      transform: translateY(101%)
+    }
+    35% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 0;
+    }
+  }
+  @keyframes paragraph-animate {
+    0% {
+      opacity: 0;
+      transform: translateY(200%);
+    }
+    19% {
+      opacity: 1;
+      transform: translateY(200%)
+    }
+    24% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(0)
+    }
+    31% {
+      opacity: 0;
+      transform: translateY(150%)
+    }
+    35% {
+      opacity: 0;
+    }
+    50% {
+      opacity: 0;
+    }
+    /* 100% {
+      transform: translateY(150%);
+      opacity: 0;
+    } */
+  }
+}
+@media (min-width: 1440px) {
+  .herroBannerSection {
+    height: calc(100vh - 55.14px);
+  }
+  .markup {
+    width: 50%;
+    top: 65%;
+    left: 42%;
+    transform: translate(-57%, -35%);
+  }
+
+  
+}
+@media (min-width: 1920px) {
+  .herroBannerSection {
+    height: calc(100vh - 55.14px);
+  }
+  .markup {
+    width: 45%;
+    top: 65%;
+    left: 37%;
+    transform: translate(-63%, -35%);
+  }
+
+  .herroBannerSection h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 2160px) {
+  .markup {
+    width: 45%;
+    top: 65%;
+    left: 37%;
+    transform: translate(-63%, -35%);
+  }
+}
