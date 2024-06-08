@@ -156,7 +156,6 @@ const Header = ({ className }) => {
                   )}
                 </VStack>
                 <VStack alignSelf="center" marginTop="3rem">
-                  <Text sx={STYLES.followUsText}>Follow us on:</Text>
                   <HStack sx={STYLES.socialMediaIconsContainerMobile}>
                     <OutterLink
                       name="youtube"
@@ -166,7 +165,14 @@ const Header = ({ className }) => {
                     <OutterLink
                       name="instagram"
                       link="https://www.instagram.com/blackviperssquad/"
+                      style={{ marginRight: "1em" }}
                     />
+                    <Link
+                      to="https://members.bvsq.com"
+                      className={styles.customLink}
+                    >
+                      <ProfileIcon />
+                    </Link>
                   </HStack>
                 </VStack>
               </Flex>
