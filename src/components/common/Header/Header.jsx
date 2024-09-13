@@ -270,7 +270,7 @@ const Header = ({ className }) => {
                   marginRight: "1em",
                 }}
               />
-              <Link to="https://members.bvsq.com" className={styles.customLink}>
+              <Link to="https://members.bvsq.mk" className={styles.customLink}>
                 <ProfileIcon />
               </Link>
             </HStack>
