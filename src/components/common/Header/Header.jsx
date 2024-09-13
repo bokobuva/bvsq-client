@@ -168,7 +168,7 @@ const Header = ({ className }) => {
                       style={{ marginRight: "1em" }}
                     />
                     <Link
-                      to="https://members.bvsq.com"
+                      to="https://members.bvsq.mk"
                       className={styles.customLink}
                     >
                       <ProfileIcon />
